@@ -23,3 +23,7 @@ Visit https://pagescms.org, authorize this private repository, and use the Homep
 ## Before launch
 
 Upload the approved TekNeek logo and photos into `public/assets/` using the filenames specified by `ASSETS.md`. Verify all third-party catalog URLs and public Popl contact URL. The live Google Sites website remains unchanged until DNS is deliberately switched.
+
+## Website preview
+
+The dedicated `tekneek-website-preview` Worker builds this development branch with `npm run build` and deploys static assets from `dist`. Keep production on `main` until preview validation is complete.

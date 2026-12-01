@@ -1,23 +1,31 @@
 {
   "heading": "Technology that works for you.",
-  "intro": "Practical computer support, business IT, networking, and connectivity services with a personal point of contact.",
+  "intro": "Practical IT, reliable connectivity, and thoughtful business automation for West Texas businesses.",
   "services": [
     {
       "title": "Computer & IT Support",
-      "description": "Help troubleshooting, maintaining, and improving everyday business technology."
+      "description": "Computer troubleshooting, software configuration, maintenance and technical support."
     },
     {
       "title": "Networking & Connectivity",
-      "description": "Network planning, configuration, troubleshooting, and improvements."
+      "description": "Wired and wireless network planning, equipment configuration, troubleshooting and performance improvements."
     },
     {
       "title": "Business Technology",
-      "description": "Solutions that support your day-to-day operations."
+      "description": "Technology consulting, equipment selection and solutions that improve business operations."
     },
     {
       "title": "TekNeek Connect",
-      "description": "Managed cellular backup internet for business continuity.",
+      "description": "Managed cellular backup internet with automatic failover, recovery and remote monitoring.",
       "link": "/connect/"
+    },
+    {
+      "title": "AI & Business Automation",
+      "description": "Explore practical AI solutions to reduce repetitive tasks and simplify business workflows."
+    },
+    {
+      "title": "SmartFollow",
+      "description": "Customer inquiry management, automated acknowledgments and follow-up tracking. Ask about pilot availability."
     }
   ]
 }
