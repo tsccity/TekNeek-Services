@@ -6,6 +6,6 @@ import digital from '../data/digital.json';
   <section class="subhero"><p class="eyebrow">TEKNEEK DIGITAL</p><h1>{digital.heading}</h1></section>
   <section class="wrap"><p class="lede">{digital.intro}</p>
     <div class="features">{digital.services.map(service => <article><h3>{service.title}</h3><p>{service.description}</p>{service.link && service.link.startsWith('/') && <a href={service.link}>Explore TekNeek Connect →</a>}</article>)}</div>
-    <a class="btn dark" href="https://m.me/TekNeekServices" target="_blank" rel="noopener noreferrer">Discuss a technology project ↗</a>
+    <div class="studio-banner"><h2>Let’s talk about your business.</h2><p>Tell us what is slowing you down, what needs to stay connected, or what you would like to automate.</p><div class="actions"><a class="btn primary" href="https://m.me/TekNeekServices" target="_blank" rel="noopener noreferrer">Discuss a technology project ↗</a><a class="btn dark" href="mailto:office@tekneekservices.com?subject=Business%20Technology%20Consultation">Request a consultation by email →</a></div></div>
   </section>
 </Base>
